@@ -6,6 +6,7 @@ Welcome to the SocialConformityStudy wiki!
 
 * We observe the rating changes in both the healthy subjects and the anxiety subjects.
 One of the EEG studies has been published here.
+https://www.ncbi.nlm.nih.gov/pubmed/29986075
 Chunliang Feng, Jianqin Cao, Yingli Li, Haiyan Wu[*Corresponding senior author], Dean Mobbs; The pursuit of social acceptance: aberrant conformity in social anxiety disorder, Social Cognitive and Affective Neuroscience, Volume 13, Issue 8, 5 2018, Pages 809–817
 
 3. EEGpre.m 
